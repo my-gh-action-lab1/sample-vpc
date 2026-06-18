@@ -35,5 +35,6 @@ variable "tags" {
     Project     = "sample-vpc"
     ManagedBy   = "Terraform"
     Environment = "dev"
+    name        = "dan-claude-test"
   }
 }
